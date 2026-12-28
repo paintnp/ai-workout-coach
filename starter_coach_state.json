@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "profile": {"goals": [], "training_experience": null, "available_equipment": [], "preferences": [], "typical_session_minutes": null},
+  "recent_sessions": [],
+  "last_performance_by_exercise": {},
+  "next_targets": {},
+  "paused_or_deferred_exercises": [],
+  "open_questions": [],
+  "last_closed_session": null
+}

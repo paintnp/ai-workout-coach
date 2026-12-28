@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "current_log": "starter_workout_log.csv",
+  "coach_state": "starter_coach_state.json",
+  "exercise_buffet": "exercise_buffet.csv",
+  "coach_prompt": "WORKOUT_COACH_PROMPT.md",
+  "last_updated": null
+}
